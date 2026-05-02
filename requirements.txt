@@ -1,0 +1,5 @@
+pyrogram
+yt-dlp
+tgcrypto
+Pillow
+Flask==3.0.0
